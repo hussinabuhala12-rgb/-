@@ -1,0 +1,6 @@
+{
+  "name": "محراب — حفظ القرآن الكريم",
+  "description": "تطبيق متكامل لحفظ القرآن الكريم بالتكرار التدريجي، الإخفاء الذكي، اختبار التسميع، وخطة المراجعة اليومية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
